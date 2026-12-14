@@ -1,0 +1,8 @@
+pyproject.toml
+src/repomind/__init__.py
+src/repomind/main.py
+src/repomind_lite.egg-info/PKG-INFO
+src/repomind_lite.egg-info/SOURCES.txt
+src/repomind_lite.egg-info/dependency_links.txt
+src/repomind_lite.egg-info/requires.txt
+src/repomind_lite.egg-info/top_level.txt
